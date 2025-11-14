@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Compressor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📦 Multi File Compressor</h1>
+
+  <!-- Huffman Compressor -->
+  <div class="container">
+    <h2>🧮 Huffman Compressor (Text/File)</h2>
+    <input type="file" id="huffmanFileInput">
+    <textarea id="huffmanTextInput" placeholder="Or enter text..."></textarea><br>
+    <button onclick="runHuffman()">Compress</button>
+    <button onclick="decodeHuffman()">Decompress</button>
+    <pre id="huffmanOutput"></pre>
+  </div>
+
+  <!-- ZIP Compressor -->
+  <div class="container">
+    <h2>🗜️ ZIP File Compressor</h2>
+    <input type="file" id="zipInput" accept=".zip"><br>
+    <button onclick="compressZip()">Compress</button>
+    <button onclick="decompressZip()">Decompress</button>
+    <pre id="zipOutput"></pre>
+  </div>
+
+  <!-- Image Compressor -->
+  <div class="container">
+    <h2>🖼️ Image Compressor</h2>
+    <input type="file" id="imageInput" accept="image/*"><br>
+    <button onclick="compressImage()">Compress</button>
+    <button onclick="decompressImage()">Decompress</button>
+    <pre id="imageOutput"></pre>
+  </div>
+
+  <!-- PDF Compressor -->
+  <div class="container">
+    <h2>📄 PDF Compressor</h2>
+    <input type="file" id="pdfInput" accept="application/pdf"><br>
+    <button onclick="compressPDF()">Compress</button>
+    <button onclick="decompressPDF()">Decompress</button>
+    <pre id="pdfOutput"></pre>
+  </div>
+
+  <!-- Video Compressor -->
+  <div class="container">
+    <h2>🎬 Video Compressor</h2>
+    <input type="file" id="videoInput" accept="video/*"><br>
+    <button onclick="compressVideo()">Compress</button>
+    <button onclick="decompressVideo()">Decompress</button>
+    <pre id="videoOutput"></pre>
+  </div>
+  
+  <!-- App Compressor -->
+  <div class="container">
+  <h2>📱 App Compressor</h2>
+  <input type="file" id="appInput" accept=".apk,.exe,.app,.msi,.dmg,.zip"><br>
+  <button onclick="compressApp()">Compress</button>
+  <button onclick="decompressApp()">Decompress</button>
+  <pre id="appOutput"></pre>
+  </div>
+
+  <script src="huffman.js"></script>
+  <script src="zip.js"></script>
+  <script src="image.js"></script>
+  <script src="pdf.js"></script>
+  <script src="video.js"></script>
+  <script src="app.js"></script>
+  
+</body>
+</html>
